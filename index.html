@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List - Mini Project</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="card app-card" aria-labelledby="title">
+      <h1 id="title">Todo List</h1>
+
+      <form id="form" class="form">
+        <input id="taskName" type="text" placeholder="Nama kegiatan..." />
+        <input id="taskDate" type="date" />
+        <button id="addBtn" type="submit">Add</button>
+      </form>
+      <p id="error" class="error" aria-live="polite"></p>
+
+      <div class="controls">
+        <input id="search" type="text" placeholder="Cari..." />
+        <select id="filter">
+          <option value="all">Semua</option>
+          <option value="today">Hari Ini</option>
+          <option value="upcoming">Akan Datang</option>
+          <option value="past">Lewat</option>
+        </select>
+        <button id="deleteAll" class="danger">Delete All</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="todo-table" aria-live="polite">
+          <thead>
+            <tr><th>Task</th><th>Tanggal</th><th>Aksi</th></tr>
+          </thead>
+          <tbody id="listBody">
+            <!-- rows inserted here -->
+          </tbody>
+        </table>
+        <p id="empty" class="muted">No task found.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
